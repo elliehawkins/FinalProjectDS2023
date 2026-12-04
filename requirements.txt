@@ -1,6 +1,6 @@
 voila
 ipywidgets
-pandas==2.3.3
+pandas
 matplotlib
 seaborn
 ipython
