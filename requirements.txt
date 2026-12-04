@@ -3,4 +3,3 @@ ipywidgets
 pandas>=3.0
 matplotlib
 seaborn
-ipykernel
